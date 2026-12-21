@@ -1,0 +1,14 @@
+KI-Entwickler (m/w/d) mit Schwerpunkt LLM-Anwendungen, Berlin oder remote
+Spreeblick AI GmbH (fiktiv)
+
+Was Sie tun:
+- Entwicklung von Anwendungen mit Large Language Models (Claude, GPT)
+- Bau von KI-Agenten und Integrationen über APIs und MCP
+- Automatisierung von Entwicklungsprozessen mit Claude Code
+
+Was Sie mitbringen:
+- Python
+- Erfahrung mit LLM-APIs
+- Git und CI/CD
+- Docker
+- Wünschenswert: TypeScript, Cloud (Azure oder AWS)
