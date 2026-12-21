@@ -1,0 +1,13 @@
+Fachinformatiker Anwendungsentwicklung (m/w/d), Köln
+Rheinland IT-Service GmbH (fiktiv)
+
+Ihre Aufgaben:
+- Weiterentwicklung interner Anwendungen in Java und JavaScript
+- Betreuung von Datenbanken (MySQL)
+- Support für Fachbereiche
+
+Ihr Profil:
+- Abgeschlossene Ausbildung als Fachinformatiker
+- Kenntnisse in Java, JavaScript und SQL
+- Git
+- Teamfähigkeit, Arbeiten nach Scrum

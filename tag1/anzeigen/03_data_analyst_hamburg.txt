@@ -1,0 +1,13 @@
+Data Analyst (m/w/d), Hamburg
+Hafenblick Logistik GmbH (fiktiv)
+
+Aufgaben:
+- Auswertung von Logistikdaten mit SQL und Python (pandas)
+- Aufbau von Dashboards in Power BI
+- Zusammenarbeit mit Fachabteilungen
+
+Anforderungen:
+- Sehr gute SQL-Kenntnisse
+- Python, insbesondere pandas
+- Power BI oder Tableau
+- Kommunikationsstärke, Deutsch fließend

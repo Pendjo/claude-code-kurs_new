@@ -1,0 +1,14 @@
+DevOps Engineer (m/w/d), München
+Alpenwerk Digital AG (fiktiv)
+
+Das erwartet Sie:
+- Aufbau und Betrieb von CI/CD-Pipelines (GitHub Actions)
+- Betrieb von Containern mit Docker und Kubernetes
+- Infrastruktur als Code mit Terraform
+
+Das bringen Sie mit:
+- Erfahrung mit Linux und Bash
+- Docker und Kubernetes
+- Terraform
+- Python für Automatisierung
+- Von Vorteil: AWS, Englisch C1

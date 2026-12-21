@@ -1,0 +1,10 @@
+{
+  "name": "Claude-Code-Kurs",
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "hostRequirements": { "cpus": 2 },
+  "postCreateCommand": "curl -fsSL https://claude.ai/install.sh | bash && pip install --user pytest",
+  "customizations": {
+    "codespaces": { "openFiles": ["README.md"] },
+    "vscode": { "settings": { "terminal.integrated.defaultProfile.linux": "bash" } }
+  }
+}

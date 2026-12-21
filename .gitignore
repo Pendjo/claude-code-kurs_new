@@ -1,0 +1,4 @@
+# Automatisch erzeugte Dateien von Python und pytest, gehören nicht ins Repository
+__pycache__/
+*.pyc
+.pytest_cache/
