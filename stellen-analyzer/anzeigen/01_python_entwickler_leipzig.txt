@@ -1,0 +1,14 @@
+Python-Entwickler (m/w/d), Leipzig oder remote
+Nordlicht Software GmbH (fiktiv)
+
+Ihre Aufgaben:
+- Entwicklung von Backend-Services in Python (FastAPI)
+- Pflege von REST-APIs und Datenbanken (PostgreSQL)
+- Code-Reviews und automatisierte Tests
+
+Ihr Profil:
+- Mehrjährige Erfahrung mit Python
+- Sicherer Umgang mit Git und Linux
+- Kenntnisse in SQL
+- Wünschenswert: Docker, CI/CD
+- Gute Deutsch- und Englischkenntnisse
