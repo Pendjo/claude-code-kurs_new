@@ -1,0 +1,13 @@
+Testmanager (m/w/d), Dresden oder remote
+Elbtal Software GmbH (fiktiv)
+
+Ihre Aufgaben:
+- Testmanagement für mehrere Softwareprojekte
+- Aufbau der Testautomatisierung mit Python
+- Fehlermanagement in JIRA
+
+Ihr Profil:
+- ISTQB-Zertifizierung
+- Sicherer Umgang mit Jira und SQL
+- Erfahrung mit Scrum
+- Wünschenswert: Grundkenntnisse in JS, Umgang mit JSON
