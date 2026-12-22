@@ -1,32 +1,36 @@
-import sys,re
-# TODO aufraeumen
-L=["Python","Java","JavaScript","TypeScript","SQL","Git","Linux","Bash","Docker","Kubernetes","Terraform","CI/CD","AWS","Azure","pandas","Power BI","Tableau","Scrum","FastAPI","PostgreSQL","MySQL"]
-def f(t):
-    r=[]
-    for x in L:
-        if re.search(r"(?<![\w])"+re.escape(x)+r"(?![\w])",t,re.IGNORECASE):
-            r.append(x)
-    return r
+import sys
+
+from extraktion import finde_skills
+
+
+def berechne_passung(gefordert, vorhanden):
+    """Liefert Passung in Prozent, erfüllte und fehlende Skills (sortiert)."""
+    erfuellt = sorted(skill for skill in gefordert if skill in vorhanden)
+    fehlend = sorted(skill for skill in gefordert if skill not in vorhanden)
+    prozent = round(100 * len(erfuellt) / len(gefordert)) if gefordert else 0
+    return prozent, erfuellt, fehlend
+
+
+def lies_datei(pfad):
+    with open(pfad, encoding="utf-8") as datei:
+        return datei.read()
+
+
 def main():
-    a=sys.argv[1]
-    p="profil.md"
-    if len(sys.argv)>3 and sys.argv[2]=="--profil": p=sys.argv[3]
-    t=open(a,encoding="utf-8").read()
-    t2=open(p,encoding="utf-8").read()
-    g=f(t)
-    v=[]
-    for x in L:
-        if re.search(r"(?<![\w])"+re.escape(x)+r"(?![\w])",t2,re.IGNORECASE):
-            v.append(x)
-    e=[]
-    fe=[]
-    for x in g:
-        if x in v: e.append(x)
-        else: fe.append(x)
-    if len(g)>0: pz=round(100*len(e)/len(g))
-    else: pz=0
-    print("Stelle:   "+t.splitlines()[0])
-    print("Passung:  "+str(pz)+" %")
-    print("Erfüllt:  "+(", ".join(sorted(e)) if e else "-"))
-    print("Fehlt:    "+(", ".join(sorted(fe)) if fe else "-"))
-main()
+    anzeige_pfad = sys.argv[1]
+    profil_pfad = "profil.md"
+    if len(sys.argv) > 3 and sys.argv[2] == "--profil":
+        profil_pfad = sys.argv[3]
+
+    anzeige = lies_datei(anzeige_pfad)
+    profil = lies_datei(profil_pfad)
+    prozent, erfuellt, fehlend = berechne_passung(finde_skills(anzeige), finde_skills(profil))
+
+    print("Stelle:   " + anzeige.splitlines()[0])
+    print(f"Passung:  {prozent} %")
+    print("Erfüllt:  " + (", ".join(erfuellt) or "-"))
+    print("Fehlt:    " + (", ".join(fehlend) or "-"))
+
+
+if __name__ == "__main__":
+    main()
