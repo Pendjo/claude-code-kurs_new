@@ -25,16 +25,29 @@ def analysiere(anzeige_text, profil_text):
     }
 
 
-def main(argv):
+def formatiere(ergebnis):
+    """Baut aus dem Ergebnis den Text für die Ausgabe."""
+    return "\n".join([
+        "Stelle:   " + ergebnis["stelle"],
+        "Passung:  " + str(ergebnis["passung"]) + " %",
+        "Erfüllt:  " + (", ".join(ergebnis["erfuellt"]) or "-"),
+        "Fehlt:    " + (", ".join(ergebnis["fehlt"]) or "-"),
+    ])
+
+
+def lies_argumente(argv):
+    """Gibt die Pfade von Anzeige und Profil zurück."""
     anzeige = argv[1]
     profil = "profil.md"
     if len(argv) > 3 and argv[2] == "--profil":
         profil = argv[3]
+    return anzeige, profil
+
+
+def main(argv):
+    anzeige, profil = lies_argumente(argv)
     ergebnis = analysiere(lies(anzeige), lies(profil))
-    print("Stelle:   " + ergebnis["stelle"])
-    print("Passung:  " + str(ergebnis["passung"]) + " %")
-    print("Erfüllt:  " + (", ".join(ergebnis["erfuellt"]) or "-"))
-    print("Fehlt:    " + (", ".join(ergebnis["fehlt"]) or "-"))
+    print(formatiere(ergebnis))
 
 
 if __name__ == "__main__":
