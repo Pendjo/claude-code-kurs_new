@@ -1,12 +1,13 @@
 """Findet Skills in einem Text (Stellenanzeige oder Profil)."""
 import re
 
-from skills import SKILLS, SYNONYME
+from skills import NICHT_NACH_PUNKT, SKILLS, SYNONYME
 
 
 def _kommt_vor(begriff, text):
     """True, wenn begriff als ganzes Wort im Text steht (Groß-/Kleinschreibung egal)."""
-    muster = r"(?<![\w])" + re.escape(begriff) + r"(?![\w])"
+    davor = r"(?<![\w.])" if begriff in NICHT_NACH_PUNKT else r"(?<![\w])"
+    muster = davor + re.escape(begriff) + r"(?![\w])"
     return re.search(muster, text, re.IGNORECASE) is not None
 
 
