@@ -22,8 +22,12 @@ def main():
     if len(sys.argv) > 3 and sys.argv[2] == "--profil":
         profil_pfad = sys.argv[3]
 
-    anzeige = lies_datei(anzeige_pfad)
-    profil = lies_datei(profil_pfad)
+    try:
+        anzeige = lies_datei(anzeige_pfad)
+        profil = lies_datei(profil_pfad)
+    except FileNotFoundError as fehler:
+        sys.exit(f"Datei nicht gefunden: {fehler.filename}")
+
     prozent, erfuellt, fehlend = berechne_passung(finde_skills(anzeige), finde_skills(profil))
 
     print("Stelle:   " + anzeige.splitlines()[0])
